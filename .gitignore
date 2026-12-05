@@ -1,0 +1,25 @@
+# Python byte-compiled / caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Distribution / build artifacts
+build/
+dist/
+*.egg-info/
+*.spec
+
+# Windows & shortcuts
+*.lnk
+Thumbs.db
+desktop.ini
+
+# Logs & IDE settings
+*.log
+.vscode/
+.idea/
